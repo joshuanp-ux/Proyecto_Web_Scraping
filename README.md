@@ -42,6 +42,20 @@ Books to Scrape: https://books.toscrape.com/
 - Colección principal: libros
 - Colección adicional: editoriales (utilizada para realizar pruebas CRUD).
 
-## 7. Autoría
+## 7. Requisitos e instalación
+
+Para ejecutar el proyecto se necesita:
+
+- Python 3.x
+- MongoDB Server
+- MongoDB Compass
+- Power BI Desktop
+
+Instalar las librerías de Python mediante:
+
+bash
+pip install -r requirements.txt
+
+## 8. Autoría
 
 Proyecto académico de Ingeniería de Sistemas e Informática.
